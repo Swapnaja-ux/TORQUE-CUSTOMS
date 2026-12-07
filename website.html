@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="favicon copy.ico">
+    <title>Torque Customs | Built Different</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <a class="logo" href="#home">
+            TORQUE<span class="red">//</span>CUSTOMS
+        </a>
+
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#builder">Build Your Ride</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#packages">Packages</a>
+        </nav>
+
+        <a class="btn" href="#booking">
+            Book a Consultation
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+
+        <div class="hero" id="home">
+
+            <div>
+
+                <span class="eyebrow">
+                    Automotive Customization Studio
+                </span>
+
+                <h1>
+                    BUILT<br>
+                    <span class="red">DIFFERENT.</span>
+                </h1>
+
+                <p>
+                    Make your machine your own.
+                    Explore custom styling, detailing and
+                    carefully selected upgrades for cars
+                    and motorcycles.
+                </p>
+
+                <a class="btn" href="#builder">
+                    Build Your Ride →
+                </a>
+
+                <a class="btn outline" href="#gallery">
+                    Explore Builds
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Process Section -->
+
+        <div class="strip">
+
+            <div>
+                <strong>01</strong>
+                Design Your Build
+            </div>
+
+            <div>
+                <strong>02</strong>
+                Choose Your Upgrades
+            </div>
+
+            <div>
+                <strong>03</strong>
+                Get an Estimate
+            </div>
+
+            <div>
+                <strong>04</strong>
+                Book a Consultation
+            </div>
+
+        </div>
+
+        <!-- Services Section -->
+
+        <section id="services">
+
+            <span class="eyebrow">What We Do</span>
+
+            <h2>Upgrade Every Detail.</h2>
+
+            <div class="grid">
+
+                <article class="card">
+
+                    <div class="icon">◈</div>
+
+                    <h3>Exterior Styling</h3>
+
+                    <p>
+                        Vinyl wraps, custom graphics and
+                        compatible body styling.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <div class="icon">◎</div>
+
+                    <h3>Wheels & Tyres</h3>
+
+                    <p>
+                        Wheel designs and suitable tyre
+                        upgrades for your vehicle.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <div class="icon">✦</div>
+
+                    <h3>Premium Detailing</h3>
+
+                    <p>
+                        Paint correction, ceramic coating
+                        and interior detailing.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <div class="icon">⚡</div>
+
+                    <h3>Motorcycle Customs</h3>
+
+                    <p>
+                        Tank graphics, seat styling and
+                        road-legal accessories.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Interactive Vehicle Builder -->
+
+        <section id="builder">
+
+            <span class="eyebrow">
+                Interactive Configurator
+            </span>
+
+            <h2>Build Your Dream Ride.</h2>
+
+            <div class="split">
+
+                <div class="panel">
+
+                    <label for="vehicle">
+                        Vehicle Type
+                    </label>
+
+                    <select id="vehicle">
+                        <option value="car">Car</option>
+                        <option value="bike">Motorcycle</option>
+                    </select>
+
+                    <label for="model">
+                        Make and Model
+                    </label>
+
+                    <input
+                        type="text"
+                        id="model"
+                        placeholder="e.g. Hyundai i20"
+                    >
+
+                    <label>Choose Your Upgrades</label>
+
+                    <div id="options"></div>
+
+                </div>
+
+                <div class="panel">
+
+                    <span class="eyebrow">
+                        Your Custom Build
+                    </span>
+
+                    <h3 id="buildname">Your Car</h3>
+
+                    <div id="summary"></div>
+
+                    <p>Estimated Total</p>
+
+                    <div class="price" id="total">
+                        ₹0
+                    </div>
+
+                    <p class="muted">
+                        Illustrative prices only.
+                        Final pricing depends on vehicle,
+                        materials and inspection.
+                        All upgrades must comply with
+                        applicable road regulations.
+                    </p>
+
+                    <button id="usebuild">
+                        Request This Build →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Gallery Section -->
+
+        <section id="gallery">
+
+            <span class="eyebrow">
+                Inspiration Gallery
+            </span>
+
+            <h2>Find Your Style.</h2>
+
+            <div class="filters">
+
+                <button class="active" data-filter="all">
+                    All Builds
+                </button>
+
+                <button data-filter="car">
+                    Cars
+                </button>
+
+                <button data-filter="bike">
+                    Bikes
+                </button>
+
+            </div>
+
+            <div class="grid">
+
+                <article class="card gallery" data-kind="car">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+                        alt="Sports Car"
+                        loading="lazy"
+                    >
+
+                    <span class="tag">Car Inspiration</span>
+
+                    <h3>Street Performance</h3>
+
+                    <p>Clean lines and premium styling.</p>
+
+                </article>
+
+                <article class="card gallery" data-kind="bike">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80"
+                        alt="Motorcycle"
+                        loading="lazy"
+                    >
+
+                    <span class="tag">Bike Inspiration</span>
+
+                    <h3>Urban Rider</h3>
+
+                    <p>Distinctive motorcycle styling.</p>
+
+                </article>
+
+                <article class="card gallery" data-kind="car">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+                        alt="Custom Car"
+                        loading="lazy"
+                    >
+
+                    <span class="tag">Car Inspiration</span>
+
+                    <h3>Midnight Edition</h3>
+
+                    <p>A bold, understated finish.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Packages Section -->
+
+        <section id="packages">
+
+            <span class="eyebrow">Sample Packages</span>
+
+            <h2>Choose Your Upgrade.</h2>
+
+            <div class="grid">
+
+                <article class="card">
+
+                    <h3>Essential</h3>
+
+                    <div class="price">₹2,999</div>
+
+                    <p>
+                        Basic detailing and styling consultation.
+                    </p>
+
+                    <button data-package="Essential">
+                        Select Package
+                    </button>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="tag">Premium</span>
+
+                    <h3>Street Edition</h3>
+
+                    <div class="price">₹14,999</div>
+
+                    <p>
+                        Detailing, graphics and styling accessories.
+                    </p>
+
+                    <button data-package="Street Edition">
+                        Select Package
+                    </button>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Signature</h3>
+
+                    <div class="price">Custom</div>
+
+                    <p>
+                        Personalized design and full
+                        build consultation.
+                    </p>
+
+                    <button data-package="Signature">
+                        Select Package
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Customer Experience Section -->
+
+        <section>
+
+            <span class="eyebrow">
+                Customer Experience
+            </span>
+
+            <h2>Made Around Your Vision.</h2>
+
+            <div class="card">
+
+                <p>
+                    Customer testimonials will appear here
+                    once genuine customer reviews are available.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Booking Section -->
+
+        <section id="booking">
+
+            <div class="split">
+
+                <div>
+
+                    <span class="eyebrow">
+                        Start Your Project
+                    </span>
+
+                    <h2>Ready to Transform Your Ride?</h2>
+
+                    <p>
+                        Tell us about your vehicle and the
+                        modifications you have in mind.
+                    </p>
+
+                    <p class="muted">
+                        Demo booking form — no information
+                        is sent to a business.
+                    </p>
+
+                </div>
+
+                <form class="panel" id="form">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        pattern="[0-9+\(\) \-]{10,16}"
+                        autocomplete="tel"
+                        required
+                    >
+
+                    <label for="date">Preferred Date</label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        required
+                    >
+
+                    <label for="details">Build Details</label>
+
+                    <textarea
+                        id="details"
+                        rows="4"
+                        required
+                    ></textarea>
+
+                    <br><br>
+
+                    <button type="submit">
+                        Preview Booking Request
+                    </button>
+
+                    <p id="status" class="notice" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+
+    <footer>
+
+        <strong>
+            TORQUE<span class="red">//</span>CUSTOMS
+        </strong>
+
+        <span class="muted">
+            Concept Website • Sample Pricing • Not a Live Workshop
+        </span>
+
+        <a href="#home">Back to Top ↑</a>
+
+    </footer>
+
+    <!-- Connecting JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
